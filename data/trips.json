@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Costa Rica Adventure",
+    "length": "7 nights",
+    "price": "$1,299",
+    "image": "images/kayak.jpg",
+    "description": "Explore rainforests and beaches."
+  },
+  {
+    "name": "Tokyo City Lights",
+    "length": "5 nights",
+    "price": "$1,799",
+    "image": "images/deluxe.jpg",
+    "description": "Experience neon streets, temples, and amazing food."
+  },
+  {
+    "name": "Paris Getaway",
+    "length": "4 nights",
+    "price": "$1,599",
+    "image": "images/food.png",
+    "description": "See iconic landmarks, museums, and cafés."
+  }
+]

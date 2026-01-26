@@ -1,11 +1,55 @@
-<!doctype html>
+<!DOCTYPE html>
 <html>
-  <head>
-    <meta charset="utf-8" />
-    <title>{{title}}</title>
-    <link rel="stylesheet" href="/css/style.css" />
-  </head>
-  <body>
-    {{{body}}}
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="/css/style.css" type="text/css">
+</head>
+<body>
+  <div id="background">
+    <div id="page">
+
+      <div id="header">
+        <div id="logo">
+          <a href="/"><img src="/images/logo.png" alt="LOGO" height="100" width="200"></a>
+        </div>
+        <div id="navigation">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li class="selected"><a href="/travel">Travel</a></li>
+            <li><a href="/rooms">Rooms</a></li>
+            <li><a href="/meals">Meals</a></li>
+            <li><a href="/news">News</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      {{{body}}}
+
+    </div>
+
+    <div id="footer">
+      <div>
+        <ul class="navigation">
+          <li><a href="/">Home</a></li>
+          <li class="active"><a href="/travel">Travel</a></li>
+          <li><a href="/rooms">Rooms</a></li>
+          <li><a href="/meals">Meals</a></li>
+          <li><a href="/news">News</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+        <div id="connect">
+          <a href="#" class="pinterest"></a>
+          <a href="#" class="facebook"></a>
+          <a href="#" class="twitter"></a>
+          <a href="#" class="googleplus"></a>
+        </div>
+      </div>
+      <p>© 2026 Travlr Getaways. All Rights Reserved</p>
+    </div>
+  </div>
+</body>
 </html>

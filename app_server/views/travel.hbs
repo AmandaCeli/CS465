@@ -1,11 +1,27 @@
-<h1>Travel</h1>
+<div id="contents">
+  <div class="box">
+    <div>
+      <div class="body">
+        <h1>Travel</h1>
 
-<ul>
-  {{#each trips}}
-    <li>{{name}} — {{days}} days</li>
-  {{/each}}
-</ul>
+        <ul id="sites">
+          {{#each trips}}
+          <li>
+            <a href="/travel">
+              <img src="/{{image}}" alt="{{name}}">
+            </a>
 
-<nav>
-  <a href="/travel">Travel</a>
-</nav>
+            <h2>{{name}}</h2>
+
+            <p>{{description}}</p>
+
+            <p><strong>Length:</strong> {{length}}</p>
+            <p><strong>Price:</strong> {{price}}</p>
+          </li>
+          {{/each}}
+        </ul>
+
+      </div>
+    </div>
+  </div>
+</div>

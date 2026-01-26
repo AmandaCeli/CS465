@@ -1,9 +1,7 @@
-const express = require("express");
+const express = require('express');
 const router = express.Router();
+const travelerController = require('../controllers/traveler');
 
-const travelerController = require("../controllers/traveler");
-
-// GET /travel
-router.get("/", (req, res) => travelerController.travel(req, res));
+router.get('/', travelerController.travel);
 
 module.exports = router;
